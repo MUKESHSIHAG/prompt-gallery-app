@@ -82,7 +82,7 @@ Each card shows the model, tags, up to **3 thumbnails**, and buttons to **copy**
 ---
 
 ## ✅ Prerequisites
-- **Node.js 18+** (Node 20 recommended)
+- **Node.js 20+** (Node v20.19.4 recommended)
 - **npm** (comes with Node)
 
 ---
@@ -95,3 +95,5 @@ git clone <YOUR_REPO_URL> prompt-gallery
 cd prompt-gallery
 npm i
 npm i styled-components
+npm run dev
+```
